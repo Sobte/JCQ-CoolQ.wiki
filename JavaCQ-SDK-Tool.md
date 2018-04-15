@@ -152,11 +152,7 @@ Maven 导入
 ```
    <groupId>com.sobte.cqp</groupId>
    <artifactId>jcq-coolq</artifactId>
-<<<<<<< HEAD
    <version>1.2.2</version>
-=======
-   <version>1.2.0</version>
->>>>>>> 6c57dc52286a26af45749090eb1c68fb0cf796f6
 ```
 
 ## JCQ-CoolQ 常用类说明
