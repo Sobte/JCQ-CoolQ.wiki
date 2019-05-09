@@ -17,7 +17,7 @@
 
 ### 环境部署
 
-1. 安装JDK(JRE)，32位，[官方地址](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+1. 安装JDK(JRE)，32位，[官方地址](http://www.java.com)
 2. 下载酷Q解压并安装，[Air(免费版)](https://cqp.cc/t/23253)，[Pro（收费版）](https://cqp.cc/t/14901)
 3. 下载[[JCQ]开发工具](https://cqp.cc/t/37318)，并将 com.sobte.cqp.jcq.cpk 部署到酷Q目录下的app目录
 4. 启动酷Q，按以下步骤依次点击，浮游窗->右键->应用->应用管理->[JCQ] 开发工具->启用，提示权限警告忽然全部同意即可
